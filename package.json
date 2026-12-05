@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "check:data": "node scripts/check-data.mjs"
+    "check:data": "node scripts/check-data.mjs",
+    "read:excel": "node scripts/read-excel.mjs"
   },
   "dependencies": {
     "react": "^19.2.8",
