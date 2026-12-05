@@ -9,13 +9,16 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "check:data": "node scripts/check-data.mjs",
-    "read:excel": "node scripts/read-excel.mjs"
+    "read:excel": "node scripts/read-excel.mjs",
+    "weather": "node scripts/fetch-weather.mjs"
   },
   "dependencies": {
+    "country-flag-icons": "^1.6.20",
+    "gsap": "^3.12.7",
+    "lucide-react": "^1.52.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.1.1",
-    "gsap": "^3.12.7"
+    "react-router-dom": "^7.1.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",

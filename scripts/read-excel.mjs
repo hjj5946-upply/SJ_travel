@@ -1,9 +1,9 @@
-// excel/ 폴더의 .xlsx 파일을 표 형태(TSV)로 뽑아주는 스크립트.
+﻿// plans/ 폴더의 .xlsx 파일을 표 형태(TSV)로 뽑아주는 스크립트.
 // Claude Code가 엑셀 계획표를 읽어서 src/data/trips.data.json 에 반영할 때 씁니다.
 //
 // 실행:
-//   npm run read:excel                     # excel/ 안의 모든 .xlsx 를 읽음
-//   npm run read:excel -- excel/내파일.xlsx  # 특정 파일만
+//   npm run read:excel                     # plans/ 안의 모든 .xlsx 를 읽음
+//   npm run read:excel -- plans/내파일.xlsx  # 특정 파일만
 //   npm run read:excel -- --json           # TSV 대신 JSON 으로 출력
 //
 // 외부 패키지 없이 동작합니다. (.xlsx = ZIP + XML 이라 zlib 으로 직접 풉니다)
@@ -206,7 +206,7 @@ const asJson = args.includes("--json");
 let targets = args.filter((a) => !a.startsWith("--"));
 
 if (targets.length === 0) {
-  const dir = fileURLToPath(new URL("../excel/", import.meta.url));
+  const dir = fileURLToPath(new URL("../plans/", import.meta.url));
   try {
     targets = readdirSync(dir)
       .filter((f) => /\.xlsx?$|\.xlsm$/i.test(f) && !f.startsWith("~$"))
@@ -218,7 +218,7 @@ if (targets.length === 0) {
 }
 
 if (targets.length === 0) {
-  console.log("excel/ 폴더에 .xlsx 파일이 없습니다. 엑셀 파일을 넣고 다시 실행해주세요.");
+  console.log("plans/ 폴더에 .xlsx 파일이 없습니다. 엑셀 파일을 넣고 다시 실행해주세요.");
   process.exit(0);
 }
 
