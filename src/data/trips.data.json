@@ -3365,12 +3365,52 @@
           {
             "id": "i15",
             "title": "이동",
-            "time": "08:30 ~ 09:00"
+            "time": "08:30 ~ 09:00",
+            "content": "신주쿠역[JB] -> 고엔지역[JB]",
+            "cost": {
+              "amount": 400,
+              "currency": "JPY"
+            }
           },
           {
             "id": "i16",
-            "title": "코엔지",
-            "time": "09:00 ~ 12:30"
+            "title": "고엔지",
+            "time": "09:00 ~ 12:30",
+            "cost": {
+              "amount": 3000,
+              "currency": "JPY"
+            }
+          },
+          {
+            "id": "i35",
+            "title": "미정",
+            "cost": {
+              "amount": 3000,
+              "currency": "JPY"
+            }
+          },
+          {
+            "id": "i36",
+            "title": "미정",
+            "cost": {
+              "amount": 3000,
+              "currency": "JPY"
+            }
+          },
+          {
+            "id": "i37",
+            "title": "신주쿠",
+            "time": "21:00 ~ 22:00",
+            "content": "이자카야",
+            "cost": {
+              "amount": 5000,
+              "currency": "JPY"
+            }
+          },
+          {
+            "id": "i38",
+            "title": "숙소",
+            "time": "22:00 ~"
           }
         ]
       },
@@ -3431,19 +3471,9 @@
             }
           },
           {
-            "id": "i23",
-            "title": "신주쿠",
-            "time": "22:10 ~ 23:00",
-            "content": "구경 및 야식 / 하이보르",
-            "cost": {
-              "amount": 5000,
-              "currency": "JPY"
-            }
-          },
-          {
             "id": "i24",
             "title": "숙소",
-            "time": "23:00 ~",
+            "time": "22:10 ~",
             "content": "편의점에서 간식 사들고 숙소"
           }
         ]
