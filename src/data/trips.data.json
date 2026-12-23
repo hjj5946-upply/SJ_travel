@@ -3280,7 +3280,8 @@
             "cost": {
               "amount": 4000,
               "currency": "JPY"
-            }
+            },
+            "note": "교자 or 간단한 점심류"
           },
           {
             "id": "i7",
@@ -3294,9 +3295,10 @@
             "time": "15:10 ~ 17:20",
             "content": "구경 및 간식",
             "cost": {
-              "amount": 4000,
+              "amount": 6000,
               "currency": "JPY"
-            }
+            },
+            "note": "초밥 & 꼬치"
           },
           {
             "id": "i9",
@@ -3435,9 +3437,10 @@
             "time": "08:20 ~ 19:30",
             "content": "디즈니씨 여행",
             "cost": {
-              "amount": 5000,
+              "amount": 8000,
               "currency": "JPY"
-            }
+            },
+            "note": "디즈니씨에서 점심 & 간식"
           },
           {
             "id": "i20",
@@ -3452,18 +3455,18 @@
           {
             "id": "i21",
             "title": "시부야",
-            "time": "20:30 ~ 22:00",
+            "time": "20:30 ~ 22:30",
             "content": "구경 및 저녁식사",
             "cost": {
               "amount": 5000,
               "currency": "JPY"
             },
-            "note": "니기리테(초밥)"
+            "note": "니기리테(초밥) 21:30 예약"
           },
           {
             "id": "i22",
             "title": "이동",
-            "time": "22:00 ~ 22:10",
+            "time": "22:30 ~ 22:50",
             "content": "구경하면서 도보 이동",
             "cost": {
               "amount": 320,
@@ -3473,7 +3476,7 @@
           {
             "id": "i24",
             "title": "숙소",
-            "time": "22:10 ~",
+            "time": "22:50 ~",
             "content": "편의점에서 간식 사들고 숙소"
           }
         ]
@@ -3522,7 +3525,8 @@
             "cost": {
               "amount": 4000,
               "currency": "JPY"
-            }
+            },
+            "note": "라멘"
           },
           {
             "id": "i29",
@@ -4280,20 +4284,20 @@
       {
         "id": "hm-f1",
         "category": "유심/eSIM",
+        "content": "KDDI 무제한(5G) 4일 / KDDI 무제한(5G) 4일",
         "cost": {
-          "amount": 57600,
+          "amount": 32700,
           "currency": "KRW"
-        },
-        "content": "KDDI 무제한(5G) 4일 / 소프트 5G/10GB 4일"
+        }
       },
       {
         "id": "hm-f2",
         "category": "교통비",
+        "content": "인천공항 장기주차장 주차비",
         "cost": {
           "amount": 58500,
           "currency": "KRW"
-        },
-        "content": "인천공항 장기주차장 주차비"
+        }
       },
       {
         "id": "hm-f3",
@@ -4305,12 +4309,12 @@
       },
       {
         "id": "hm2-f1",
-        "category": "유심",
+        "category": "유심/eSIM",
+        "content": "티모바일(7일) / 매일 3GB(7일)",
         "cost": {
-          "amount": 30000,
+          "amount": 40000,
           "currency": "KRW"
-        },
-        "content": "KDDI - 3일 무제한(5G)"
+        }
       },
       {
         "id": "hm2-f3",
@@ -4322,12 +4326,12 @@
       },
       {
         "id": "hm3-f1",
-        "category": "유심",
+        "category": "유심/eSIM",
+        "content": "KDDI - 4일 무제한(5G) / KDDI 4일 무제한(5G)",
         "cost": {
-          "amount": 57600,
+          "amount": 32700,
           "currency": "KRW"
-        },
-        "content": "KDDI - 3일 무제한(5G)"
+        }
       },
       {
         "id": "hm3-f2",
