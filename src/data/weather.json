@@ -50,15 +50,15 @@
       "code": 53
     },
     "5": {
-      "min": 16,
+      "min": 15,
       "max": 26,
       "code": 55
     }
   },
   "osaka-2023-01": {
     "1": {
-      "min": 1,
-      "max": 8,
+      "min": 0,
+      "max": 7,
       "code": 3
     },
     "2": {
@@ -72,8 +72,8 @@
       "code": 53
     },
     "4": {
-      "min": -1,
-      "max": 9,
+      "min": -3,
+      "max": 8,
       "code": 71
     }
   },
@@ -89,7 +89,7 @@
       "code": 63
     },
     "3": {
-      "min": 26,
+      "min": 25,
       "max": 28,
       "code": 53
     },
@@ -106,12 +106,12 @@
   },
   "tokyo-2023-09": {
     "1": {
-      "min": 22,
+      "min": 21,
       "max": 31,
       "code": 51
     },
     "2": {
-      "min": 23,
+      "min": 21,
       "max": 29,
       "code": 63
     },
@@ -128,7 +128,7 @@
   },
   "fukuoka-2024-03": {
     "1": {
-      "min": 4,
+      "min": 5,
       "max": 10,
       "code": 51
     },
@@ -139,7 +139,7 @@
     },
     "3": {
       "min": 0,
-      "max": 10,
+      "max": 11,
       "code": 53
     }
   },
@@ -155,26 +155,26 @@
       "code": 53
     },
     "3": {
-      "min": 17,
+      "min": 16,
       "max": 26,
       "code": 51
     }
   },
   "honeymoon-2027-01": {
     "1": {
-      "min": 0,
-      "max": 10,
+      "min": -1,
+      "max": 9,
       "code": 3,
       "normal": true
     },
     "2": {
-      "min": -3,
-      "max": 6,
-      "code": 3,
+      "min": 0,
+      "max": 9,
+      "code": 51,
       "normal": true
     },
     "3": {
-      "min": 1,
+      "min": 0,
       "max": 9,
       "code": 3,
       "normal": true
@@ -186,20 +186,20 @@
       "normal": true
     },
     "5": {
-      "min": 20,
+      "min": 21,
       "max": 26,
       "code": 3,
       "normal": true
     },
     "6": {
-      "min": 20,
+      "min": 21,
       "max": 26,
       "code": 51,
       "normal": true
     },
     "7": {
-      "min": 20,
-      "max": 25,
+      "min": 21,
+      "max": 26,
       "code": 51,
       "normal": true
     },
@@ -210,13 +210,13 @@
       "normal": true
     },
     "9": {
-      "min": 20,
-      "max": 25,
+      "min": 21,
+      "max": 26,
       "code": 3,
       "normal": true
     },
     "10": {
-      "min": 20,
+      "min": 21,
       "max": 26,
       "code": 3,
       "normal": true
@@ -253,14 +253,14 @@
       "code": 65
     },
     "2": {
-      "min": 18,
+      "min": 17,
       "max": 26,
       "code": 61
     }
   },
   "tokyo-2018-11": {
     "1": {
-      "min": 14,
+      "min": 13,
       "max": 22,
       "code": 63
     },
@@ -273,7 +273,7 @@
   "tokyo-2019-09-short": {
     "1": {
       "min": 18,
-      "max": 28,
+      "max": 27,
       "code": 3
     },
     "2": {
