@@ -3382,7 +3382,8 @@
             "cost": {
               "amount": 4500,
               "currency": "JPY"
-            }
+            },
+            "note": "야키니쿠 or 라멘 or 돈까스"
           },
           {
             "id": "i35",
@@ -3408,7 +3409,8 @@
             "cost": {
               "amount": 5000,
               "currency": "JPY"
-            }
+            },
+            "note": "꼬치 or 오코노미야키"
           },
           {
             "id": "i38",
@@ -3527,7 +3529,7 @@
               "amount": 4000,
               "currency": "JPY"
             },
-            "note": "라멘"
+            "note": "라멘(중화소바타가노) or 땡기는거"
           },
           {
             "id": "i29",
@@ -3631,7 +3633,7 @@
             "time": "11:20 ~ 13:00",
             "content": "와이키키 시내에서 식사",
             "cost": {
-              "amount": 80,
+              "amount": 200,
               "currency": "USD"
             }
           },
@@ -3670,15 +3672,6 @@
         "weekday": "WED",
         "items": [
           {
-            "id": "i60",
-            "title": "아침식사",
-            "time": "12:00 ~ 14:00",
-            "cost": {
-              "amount": 100,
-              "currency": "USD"
-            }
-          },
-          {
             "id": "i15",
             "title": "이동",
             "time": "12:00 ~ 13:00",
@@ -3693,9 +3686,9 @@
             "id": "i18",
             "title": "카카아코",
             "time": "13:00 ~ 16:30",
-            "content": "구경",
+            "content": "벽화거리 구경 & 식사",
             "cost": {
-              "amount": 150,
+              "amount": 250,
               "currency": "USD"
             }
           },
@@ -3716,7 +3709,7 @@
             "time": "17:10 ~ 19:30",
             "content": "구경 및 저녁식사",
             "cost": {
-              "amount": 300,
+              "amount": 400,
               "currency": "USD"
             }
           },
@@ -3754,11 +3747,12 @@
             "id": "i24",
             "title": "렌터카 수령",
             "time": "07:00 ~ 07:30",
+            "content": "SIXT 와이키키 알로힐라니",
             "cost": {
-              "amount": 300,
+              "amount": 400,
               "currency": "USD"
             },
-            "note": "기름값 별도"
+            "note": "기름값 + 호텔 주차비"
           },
           {
             "id": "i25",
@@ -3801,7 +3795,7 @@
             "time": "14:20 ~ 16:00",
             "content": "구경 & 점심식사",
             "cost": {
-              "amount": 100,
+              "amount": 250,
               "currency": "USD"
             }
           },
@@ -3815,7 +3809,11 @@
             "id": "i32",
             "title": "와이메아 밸리",
             "time": "16:20 ~ 17:50",
-            "content": "구경"
+            "content": "구경",
+            "cost": {
+              "amount": 120,
+              "currency": "USD"
+            }
           },
           {
             "id": "i33",
@@ -3849,7 +3847,7 @@
               "amount": 400,
               "currency": "USD"
             },
-            "note": "울프강 스테이크 하우스"
+            "note": "울프강 스테이크 하우스 (19:00 예약)"
           },
           {
             "id": "i37",
@@ -3924,7 +3922,7 @@
             "time": "12:50 ~ 15:00",
             "content": "구경 및 점심식사",
             "cost": {
-              "amount": 150,
+              "amount": 200,
               "currency": "USD"
             }
           },
@@ -3947,7 +3945,7 @@
             "time": "17:50 ~ 19:30",
             "content": "시내 구경 및 저녁식사",
             "cost": {
-              "amount": 150,
+              "amount": 300,
               "currency": "USD"
             },
             "note": "야드하우스/듀크스"
@@ -3969,7 +3967,7 @@
             "time": "19:50 ~ 21:00",
             "content": "구경 및 쇼핑",
             "cost": {
-              "amount": 100,
+              "amount": 150,
               "currency": "USD"
             }
           },
@@ -3990,7 +3988,7 @@
             "time": "21:20 ~ 22:30",
             "content": "숙소 주변 놀기 및 야식",
             "cost": {
-              "amount": 70,
+              "amount": 150,
               "currency": "USD"
             }
           },
@@ -4012,7 +4010,7 @@
             "time": "09:00 ~ 22:00",
             "content": "자유시간",
             "cost": {
-              "amount": 300,
+              "amount": 350,
               "currency": "USD"
             }
           }
@@ -4343,10 +4341,10 @@
         }
       },
       {
-        "id": "hm2-f3",
-        "category": "비상금",
+        "id": "hm2-f2",
+        "category": "비상금/팁",
         "cost": {
-          "amount": 100,
+          "amount": 200,
           "currency": "USD"
         }
       },
