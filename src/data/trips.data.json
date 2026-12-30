@@ -3281,21 +3281,22 @@
               "amount": 4000,
               "currency": "JPY"
             },
-            "note": "교자 or 간단한 점심류"
+            "note": "간단한 간식(교자 등)"
           },
           {
             "id": "i7",
             "title": "이동",
             "time": "14:40 ~ 15:10",
-            "content": "구경하면서 도보 이동"
+            "content": "놀면서 시모키타자와로 이동",
+            "note": "도보"
           },
           {
             "id": "i8",
             "title": "시모키타자와",
-            "time": "15:10 ~ 17:20",
+            "time": "15:10 ~ 18:10",
             "content": "구경 및 간식",
             "cost": {
-              "amount": 6000,
+              "amount": 7000,
               "currency": "JPY"
             },
             "note": "Sushi Sumibi Shimokitazawa (스시&꼬치)"
@@ -3303,57 +3304,31 @@
           {
             "id": "i9",
             "title": "이동",
-            "time": "17:20 ~ 17:50",
-            "content": "시모키타자와역[IN] -> 시부야역[H] -> 카미야초역",
+            "time": "18:10 ~ 18:30",
+            "content": "시모키타자와역[OH] -> 신주쿠역",
             "cost": {
-              "amount": 720,
-              "currency": "JPY"
-            }
-          },
-          {
-            "id": "i10",
-            "title": "아자부다이 힐즈",
-            "time": "17:50 ~ 18:50",
-            "content": "구경 & 쇼핑",
-            "cost": {
-              "amount": 3000,
-              "currency": "JPY"
-            }
-          },
-          {
-            "id": "i11",
-            "title": "도쿄타워",
-            "time": "18:50 ~ 19:30",
-            "content": "구경 & 사진찍기"
-          },
-          {
-            "id": "i12",
-            "title": "이동",
-            "time": "19:30 ~ 20:00",
-            "content": "카미야초역[H] -> 롯폰기역[E] -> 신주쿠역",
-            "cost": {
-              "amount": 660,
+              "amount": 340,
               "currency": "JPY"
             }
           },
           {
             "id": "i13",
             "title": "신주쿠",
-            "time": "20:00 ~ 21:40",
+            "time": "18:30 ~ 21:00",
             "content": "구경 및 저녁식사",
             "cost": {
-              "amount": 5000,
+              "amount": 4000,
               "currency": "JPY"
             },
-            "note": "츠루동탄(우동&카레) - 웨이팅예상"
+            "note": "츠루동탄(우동&카레) - 웨이팅"
           },
           {
             "id": "i14",
             "title": "숙소",
-            "time": "21:40 ~",
-            "content": "편의점에서 간식 사들고 숙소",
+            "time": "21:00 ~",
+            "content": "편의점 쇼핑",
             "cost": {
-              "amount": 2000,
+              "amount": 1000,
               "currency": "JPY"
             }
           }
@@ -3367,7 +3342,7 @@
           {
             "id": "i15",
             "title": "이동",
-            "time": "08:30 ~ 09:00",
+            "time": "09:20 ~ 10:00",
             "content": "신주쿠역[JB] -> 고엔지역[JB]",
             "cost": {
               "amount": 400,
@@ -3377,37 +3352,50 @@
           {
             "id": "i16",
             "title": "고엔지",
-            "time": "09:00 ~ 13:00",
+            "time": "10:00 ~ 14:00",
             "content": "구경 & 점심식사",
             "cost": {
-              "amount": 4500,
-              "currency": "JPY"
-            },
-            "note": "야키니쿠 or 라멘 or 돈까스"
-          },
-          {
-            "id": "i35",
-            "title": "미정",
-            "cost": {
-              "amount": 3000,
+              "amount": 4000,
               "currency": "JPY"
             }
           },
           {
-            "id": "i36",
-            "title": "미정",
+            "id": "i39",
+            "title": "이동",
+            "time": "14:00 ~ 14:20",
+            "content": "고엔지역[JB] -> 기지조치역",
             "cost": {
-              "amount": 3000,
+              "amount": 420,
+              "currency": "JPY"
+            }
+          },
+          {
+            "id": "i40",
+            "title": "기지조치",
+            "time": "14:20 ~ 17:30",
+            "content": "구경 & 간식",
+            "cost": {
+              "amount": 4000,
+              "currency": "JPY"
+            }
+          },
+          {
+            "id": "i41",
+            "title": "이동",
+            "time": "17:30 ~ 18:10",
+            "content": "기지조치역[JC] -> 신주쿠역",
+            "cost": {
+              "amount": 520,
               "currency": "JPY"
             }
           },
           {
             "id": "i37",
             "title": "신주쿠",
-            "time": "21:00 ~ 22:00",
-            "content": "이자카야",
+            "time": "18:10 ~ 21:00",
+            "content": "구경 & 저녁식사",
             "cost": {
-              "amount": 5000,
+              "amount": 7000,
               "currency": "JPY"
             },
             "note": "꼬치 or 오코노미야키"
@@ -3415,7 +3403,12 @@
           {
             "id": "i38",
             "title": "숙소",
-            "time": "22:00 ~"
+            "time": "21:00 ~",
+            "content": "편의점",
+            "cost": {
+              "amount": 2000,
+              "currency": "JPY"
+            }
           }
         ]
       },
@@ -3440,7 +3433,7 @@
             "time": "08:20 ~ 19:30",
             "content": "디즈니씨 여행",
             "cost": {
-              "amount": 9000,
+              "amount": 8000,
               "currency": "JPY"
             },
             "note": "디즈니씨에서 점심 & 간식"
@@ -3459,7 +3452,7 @@
             "id": "i21",
             "title": "시부야",
             "time": "20:30 ~ 22:30",
-            "content": "구경 및 저녁식사",
+            "content": "저녁식사",
             "cost": {
               "amount": 9000,
               "currency": "JPY"
@@ -3470,9 +3463,9 @@
             "id": "i22",
             "title": "이동",
             "time": "22:30 ~ 22:50",
-            "content": "구경하면서 도보 이동",
+            "content": "시부야역[JS] -> 신주쿠역",
             "cost": {
-              "amount": 320,
+              "amount": 400,
               "currency": "JPY"
             }
           },
@@ -3480,9 +3473,9 @@
             "id": "i24",
             "title": "숙소",
             "time": "22:50 ~",
-            "content": "편의점에서 간식 사들고 숙소",
+            "content": "편의점",
             "cost": {
-              "amount": 2000,
+              "amount": 1000,
               "currency": "JPY"
             }
           }
@@ -3501,7 +3494,8 @@
             "cost": {
               "amount": 520,
               "currency": "JPY"
-            }
+            },
+            "note": "역 캐비넷에 짐보관(하와이 짐)"
           },
           {
             "id": "i26",
@@ -3526,7 +3520,7 @@
             "time": "12:15 ~ 15:00",
             "content": "거리 구경 및 점심식사",
             "cost": {
-              "amount": 4000,
+              "amount": 4500,
               "currency": "JPY"
             },
             "note": "라멘(중화소바타가노) or 땡기는거"
@@ -3555,7 +3549,12 @@
             "id": "i31",
             "title": "시나가와역",
             "time": "16:30 ~ 17:00",
-            "content": "짐찾기"
+            "content": "캐비닛 짐찾기",
+            "cost": {
+              "amount": 1500,
+              "currency": "JPY"
+            },
+            "note": "하와이 짐 찾기"
           },
           {
             "id": "i32",
@@ -3635,7 +3634,8 @@
             "cost": {
               "amount": 200,
               "currency": "USD"
-            }
+            },
+            "note": "테디스비거버거"
           },
           {
             "id": "i6",
@@ -3768,8 +3768,7 @@
             "cost": {
               "amount": 200000,
               "currency": "KRW"
-            },
-            "note": "클룩 결제"
+            }
           },
           {
             "id": "i27",
@@ -4092,17 +4091,27 @@
             "id": "i5",
             "title": "신바시",
             "time": "20:40 ~ 22:30",
-            "content": "구경 및 저녁식사",
+            "content": "구경 및 저녁식사(시간&컨디션에따라 안갈수도있음 - planB)",
             "cost": {
               "amount": 4000,
               "currency": "JPY"
             }
           },
           {
+            "id": "i5-1",
+            "title": "이동",
+            "time": "22:30 ~ 22:50",
+            "content": "신바시역[JY] -> 시나가와역",
+            "cost": {
+              "amount": 400,
+              "currency": "JPY"
+            }
+          },
+          {
             "id": "i6",
             "title": "숙소",
-            "time": "22:30 ~",
-            "content": "편의점 들리기",
+            "time": "22:50 ~",
+            "content": "편의점",
             "cost": {
               "amount": 1500,
               "currency": "JPY"
@@ -4141,14 +4150,14 @@
             "time": "08:30 ~ 14:30",
             "content": "점심 & 간식",
             "cost": {
-              "amount": 3500,
+              "amount": 5000,
               "currency": "JPY"
             }
           },
           {
             "id": "i8-1",
             "title": "이동",
-            "time": "14:30 ~ 15:20",
+            "time": "14:30 ~ 15:30",
             "content": "도시마엔역[E] -> 우시고메카구라자카역",
             "cost": {
               "amount": 560,
@@ -4157,31 +4166,63 @@
           },
           {
             "id": "i8-2",
-            "title": "카구라자카",
+            "title": "가구라자카",
+            "time": "15:30 ~ 17:30",
+            "content": "구경 & 간식",
             "cost": {
               "amount": 3000,
               "currency": "JPY"
             }
           },
           {
-            "id": "i62",
-            "title": "미정",
+            "id": "i65",
+            "title": "이동",
+            "time": "17:30 ~ 18:00",
+            "content": "이다바시역[N] -> 롯폰기역",
             "cost": {
-              "amount": 3000,
+              "amount": 360,
               "currency": "JPY"
             }
           },
           {
-            "id": "i63",
-            "title": "저녁식사",
+            "id": "i66",
+            "title": "롯폰기",
+            "time": "18:00 ~ 22:00",
+            "content": "아자부다이힐즈/일루미네이션/도쿄타워 거리 구경 & 저녁식사",
             "cost": {
-              "amount": 3000,
+              "amount": 5500,
+              "currency": "JPY"
+            }
+          },
+          {
+            "id": "i67",
+            "title": "이동",
+            "time": "22:00 ~ 22:30",
+            "content": "미타역[A] -> 고탄다역",
+            "cost": {
+              "amount": 360,
+              "currency": "JPY"
+            }
+          },
+          {
+            "id": "i68",
+            "title": "돈키호테",
+            "time": "22:50 ~ 23:50",
+            "content": "코단다점",
+            "cost": {
+              "amount": 7000,
               "currency": "JPY"
             }
           },
           {
             "id": "i64",
-            "title": "숙소"
+            "title": "숙소",
+            "time": "22:30 ~",
+            "content": "편의점",
+            "cost": {
+              "amount": 1000,
+              "currency": "JPY"
+            }
           }
         ]
       },
@@ -4193,7 +4234,7 @@
           {
             "id": "i9",
             "title": "이동",
-            "time": "09:00 ~ 10:00",
+            "time": "08:40 ~ 09:40",
             "content": "시나가와역[JO] -> 가마쿠라역",
             "cost": {
               "amount": 1620,
@@ -4203,7 +4244,7 @@
           {
             "id": "i10",
             "title": "가마쿠라",
-            "time": "10:00 ~ 14:30",
+            "time": "09:40 ~ 14:30",
             "content": "구경 및 점심식사",
             "cost": {
               "amount": 4000,
@@ -4226,7 +4267,7 @@
             "time": "15:10 ~ 19:00",
             "content": "구경",
             "cost": {
-              "amount": 4000,
+              "amount": 6000,
               "currency": "JPY"
             }
           },
