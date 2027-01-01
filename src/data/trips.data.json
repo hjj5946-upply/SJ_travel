@@ -3296,7 +3296,7 @@
             "time": "15:10 ~ 18:10",
             "content": "구경 및 간식",
             "cost": {
-              "amount": 7000,
+              "amount": 6000,
               "currency": "JPY"
             },
             "note": "Sushi Sumibi Shimokitazawa (스시&꼬치)"
@@ -3671,10 +3671,10 @@
             "time": "18:30 ~ 22:30",
             "content": "구경 & 저녁식사",
             "cost": {
-              "amount": 300,
+              "amount": 200,
               "currency": "USD"
             },
-            "note": "아일랜드 빈티지 쉐이브 아이스(빙수)"
+            "note": "야드하우스, 아일랜드 빈티지 쉐이브 아이스(빙수)"
           },
           {
             "id": "i9",
@@ -3694,7 +3694,7 @@
             "time": "10:30 ~ 12:30",
             "content": "쇼핑",
             "cost": {
-              "amount": 70,
+              "amount": 100,
               "currency": "USD"
             }
           },
@@ -3713,11 +3713,12 @@
             "id": "i18",
             "title": "카카아코 거리",
             "time": "13:20 ~ 15:30",
-            "content": "구경 & 점심식사",
+            "content": "구경 & 간식",
             "cost": {
-              "amount": 200,
+              "amount": 70,
               "currency": "USD"
-            }
+            },
+            "note": "랜덤"
           },
           {
             "id": "i19",
@@ -3736,10 +3737,10 @@
             "time": "15:50 ~ 18:50",
             "content": "구경 및 저녁식사",
             "cost": {
-              "amount": 250,
+              "amount": 100,
               "currency": "USD"
             },
-            "note": "옥동식, GangnamCha(버블티)"
+            "note": "포케앤박스(포케), GangnamCha(버블티)"
           },
           {
             "id": "i21",
@@ -3758,10 +3759,9 @@
             "time": "19:20 ~ 21:30",
             "content": "구경 & 카페 & 산책",
             "cost": {
-              "amount": 200,
+              "amount": 100,
               "currency": "USD"
-            },
-            "note": "하드록카페(카페&펍)"
+            }
           },
           {
             "id": "i23",
@@ -3769,7 +3769,7 @@
             "time": "21:30 ~",
             "content": "다음날 아침 간식 사기",
             "cost": {
-              "amount": 30,
+              "amount": 50,
               "currency": "USD"
             }
           }
@@ -3820,14 +3820,14 @@
             "time": "13:30 ~ 16:00",
             "content": "구경 & 점심식사",
             "cost": {
-              "amount": 250,
+              "amount": 200,
               "currency": "USD"
             },
             "note": "지오반니 새우트럭"
           },
           {
             "id": "i34",
-            "title": "라이아케아 비치",
+            "title": "라니아케아 비치",
             "time": "16:00 ~ 18:20",
             "content": "바다/거북이/일몰구경  & 드라이브"
           },
@@ -3857,8 +3857,9 @@
             "id": "i37",
             "title": "숙소",
             "time": "22:30 ~",
+            "content": "간식 사기",
             "cost": {
-              "amount": 30,
+              "amount": 50,
               "currency": "USD"
             }
           }
@@ -3881,10 +3882,7 @@
             "title": "호오말루히아",
             "time": "08:40 ~ 11:00",
             "content": "구경 & 간식먹기",
-            "cost": {
-              "amount": 50,
-              "currency": "USD"
-            }
+            "note": "간식 미리 사두기"
           },
           {
             "id": "i40",
@@ -3950,11 +3948,21 @@
               "amount": 300,
               "currency": "USD"
             },
-            "note": "야드하우스/듀크스"
+            "note": "Duke's Waikiki(해산물 레스토랑) & 포케"
           },
           {
             "id": "i73",
             "title": "힐튼빌리지 불꽃놀이 19:45 시작"
+          },
+          {
+            "id": "i76",
+            "title": "와이키키 시내",
+            "content": "분위기 있는 펍/식당",
+            "cost": {
+              "amount": 100,
+              "currency": "USD"
+            },
+            "note": "surf bar waikiki(칵테일바)"
           },
           {
             "id": "i55",
@@ -3974,10 +3982,9 @@
             "time": "09:00 ~ 22:00",
             "content": "호놀룰루 쿠키 컴퍼니",
             "cost": {
-              "amount": 400,
+              "amount": 600,
               "currency": "USD"
-            },
-            "note": "치즈케이크팩토리, 마루카메 우동"
+            }
           },
           {
             "id": "i74",
@@ -3986,6 +3993,10 @@
           {
             "id": "i75",
             "title": "쿠히오 비치 훌라 쇼 관람 - 18:30 ~ 19:30 듀크 카하나모쿠 동상"
+          },
+          {
+            "id": "i77",
+            "title": "치즈케이크팩토리(야식)"
           }
         ]
       },
@@ -4065,12 +4076,12 @@
             "id": "i5",
             "title": "신바시",
             "time": "20:40 ~ 22:30",
-            "content": "구경 및 저녁식사(시간&컨디션에따라 안갈수도있음 - planB)",
+            "content": "저녁식사",
             "cost": {
-              "amount": 4000,
+              "amount": 10000,
               "currency": "JPY"
             },
-            "note": "야키니쿠"
+            "note": "Yakiniku Kokokara Deluxe(야키니쿠)"
           },
           {
             "id": "i5-1",
@@ -4165,8 +4176,7 @@
             "cost": {
               "amount": 5500,
               "currency": "JPY"
-            },
-            "note": "규카츠"
+            }
           },
           {
             "id": "i67",
@@ -4221,9 +4231,10 @@
             "time": "09:40 ~ 14:30",
             "content": "구경 및 점심식사",
             "cost": {
-              "amount": 4000,
+              "amount": 10000,
               "currency": "JPY"
-            }
+            },
+            "note": "교토가츠큐(규카츠)"
           },
           {
             "id": "i11",
@@ -4241,7 +4252,7 @@
             "time": "15:10 ~ 19:00",
             "content": "구경",
             "cost": {
-              "amount": 6000,
+              "amount": 3000,
               "currency": "JPY"
             }
           },
@@ -4279,17 +4290,17 @@
             "id": "i16",
             "title": "시나가와",
             "time": "21:45 ~ 23:00",
-            "content": "시나가와 숙소 근처 구경하며 놀기",
-            "cost": {
-              "amount": 2000,
-              "currency": "JPY"
-            }
+            "content": "시나가와 숙소 근처 구경하며 놀기"
           },
           {
             "id": "i17",
             "title": "숙소",
             "time": "23:00 ~",
-            "content": "끝.."
+            "content": "편의점",
+            "cost": {
+              "amount": 1500,
+              "currency": "JPY"
+            }
           }
         ]
       },
